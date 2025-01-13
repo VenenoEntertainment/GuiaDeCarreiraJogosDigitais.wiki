@@ -174,3 +174,33 @@ TetraTech - [Trabalhe Conosco](https://www.tetratech.com/careers/) - Estados Uni
 Powersim - [Trabalhe Conosco](https://powersimsolutions.com/career.html) - Estados Unidos
 
 OpenFOAM - [Trabalhe Conosco](https://www.openfoam.com/careers) - Reino Unido
+
+Oculus VR
+
+Magic Leap
+
+Unity Technologies
+
+Epic Games
+
+Vuforia
+
+Zappar
+
+Hololens
+
+ARKit
+
+ARCore
+
+Vuforia
+
+Magic Leap
+
+Oculus VR
+
+Unity Technologies
+
+Epic Games
+
+Hololens
