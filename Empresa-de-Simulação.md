@@ -153,17 +153,31 @@ Ubisoft Research Team - Equipe de pesquisa da Ubisoft, especialistas em simulaç
 Principais empresas de simulação
 
 ESSS (Engineering Simulation and Scientific Software) - Brasil
+
 Ansys - Estados Unidos
+
 Siemens PLM Software - Alemanha
+
 Dassault Systèmes - França
+
 Autodesk - Estados Unidos
+
 MSC Software - Estados Unidos
+
 Altair Engineering - Estados Unidos
+
 COMSOL - Suécia
+
 ANSYS - Estados Unidos
+
 SimScale - Suíça
+
 TetraTech - Estados Unidos
+
 Powersim - Estados Unidos
+
 OpenFOAM - Reino Unido
+
 Simufact - Alemanha
+
 Abaqus
