@@ -152,32 +152,25 @@ Ubisoft Research Team - Equipe de pesquisa da Ubisoft, especialistas em simulaç
 
 Principais empresas de simulação
 
-ESSS (Engineering Simulation and Scientific Software) - Brasil
 
-Ansys - Estados Unidos
+ESSS (Engineering Simulation and Scientific Software) - [Trabalhe Conosco](https://www.esss.com/empresa/trabalhe-conosco/) - Brasil
 
-Siemens PLM Software - Alemanha
+Ansys - [Trabalhe Conosco](https://www.ansys.com/careers) - Estados Unidos
 
-Dassault Systèmes - França
+Siemens PLM Software - [Trabalhe Conosco](https://www.siemens.com/br/pt/empresa/carreira.html) - Alemanha
 
-Autodesk - Estados Unidos
+Dassault Systèmes - [Trabalhe Conosco](https://www.3ds.com/careers) - França
 
-MSC Software - Estados Unidos
+Autodesk - [Trabalhe Conosco](https://www.autodesk.com/careers/overview) - Estados Unidos
 
-Altair Engineering - Estados Unidos
+Altair Engineering - [Trabalhe Conosco](https://altair.com/careers) - Estados Unidos
 
-COMSOL - Suécia
+COMSOL - [Trabalhe Conosco](https://www.comsol.com/company/careers/) - Suécia
 
-ANSYS - Estados Unidos
+SimScale - [Trabalhe Conosco](https://www.simscale.com/jobs/) - Suíça
 
-SimScale - Suíça
+TetraTech - [Trabalhe Conosco](https://www.tetratech.com/careers/) - Estados Unidos
 
-TetraTech - Estados Unidos
+Powersim - [Trabalhe Conosco](https://powersimsolutions.com/career.html) - Estados Unidos
 
-Powersim - Estados Unidos
-
-OpenFOAM - Reino Unido
-
-Simufact - Alemanha
-
-Abaqus
+OpenFOAM - [Trabalhe Conosco](https://www.openfoam.com/careers) - Reino Unido
